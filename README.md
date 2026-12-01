@@ -3,7 +3,7 @@
 Folia / Folium 的「空白」歌词样式：不渲染任何歌词元素，只保留宿主的背景 / 视频层（净屏）。给只想看画面的人，也是样式列表的兜底项。
 
 - 模组 id：`blank`
-- 版本：1.0.1
+- 版本：1.0.2
 - 作者：furry-maimai-fork（https://github.com/furry-maimai-fork）
 - 权限：无。纯渲染端，不联网，不读写宿主数据。
 - 入口：`client.mjs`；在 `folium.registries.visualizers` 注册歌词样式 `blank`。
